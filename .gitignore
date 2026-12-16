@@ -1,0 +1,6 @@
+.playwright-mcp/
+AlgoNote.html
+story.html
+fe-b.html
+node_modules/
+*.log
